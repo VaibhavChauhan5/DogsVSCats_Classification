@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Datasets - Exclude large files/directories
+train/
+test/
+*.jpg
+*.png
+
+# VS Code
+.vscode/
